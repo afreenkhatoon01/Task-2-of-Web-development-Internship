@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #010a13;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-image: url(https://static.vecteezy.com/system/resources/previews/012/433/747/original/aesthetic-colorful-pastel-floral-fluid-abstract-background-vector.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 80px;
+  padding-bottom: 60px;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: hsl(350, 83%, 77%);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  z-index: 1000;
+}
+
+.main-container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1200px;
+}
+
+#contactform {
+  background-image: url(https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvcm00OTYtcG9zdGVyYmctMDUtbDA2Z3J1OG4uanBn.jpg);
+  padding: 10px;
+  border-radius: 15px;
+  width: 400px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#contactform h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #142538;
+}
+
+#contactform label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+#contactform input,
+#contactform textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+#contactform button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background-color: #142538;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#contactform button:hover {
+  background-color: #0a1929;
+}
+
+.todo-container {
+  background: #E0F4FF;
+  padding: 50px;
+  border-radius: 15px;
+  width: 400px;
+  height: 100px;
+  text-align: center;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  background-image: url(https://png.pngtree.com/background/20230411/original/pngtree-abstract-background-minimalist-pastel-color-soft-vector-picture-image_2387112.jpg);
+  background-size: cover;
+}
+
+.todo-container h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  color: #110404;
+  text-transform: uppercase;
+}
+
+.todo-container form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#taskinput {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #0f151c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: grab;
+}
+
+button:hover {
+  background-color: #074689;
+}
+
+#tasklist {
+  list-style: disc inside;
+  padding: 0;
+  margin-top: 10px;
+  text-align: left;
+}
+
+li {
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+li.done {
+  text-decoration: line-through;
+  color: rgb(144, 110, 110);
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: hsl(348, 88%, 80%);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
